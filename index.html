@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>WebFrame — Turn your photos into a living frame</title>
+  <meta name="description" content="WebFrame turns the photos on your device into an instant slideshow, album, and auto-playing digital frame. Private, fast, and works on any screen." />
+  <meta name="theme-color" content="#0D0D0F" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="icon-256.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ LANDING ============ -->
+  <main id="landing" class="view is-active">
+    <div class="landing">
+
+      <header class="topbar">
+        <button class="brand" data-action="home" aria-label="WebFrame home">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="wordmark">Web<b>Frame</b></span>
+        </button>
+        <nav>
+          <a href="#features">Features</a>
+          <a href="#how">How it works</a>
+          <a href="#privacy">Privacy</a>
+          <button class="theme-toggle" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button class="btn btn-primary" data-action="launch">Launch app</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <span class="eyebrow"><span class="dot"></span> Your photos, framed in seconds</span>
+        <h1>Turn any photo into a <span class="accent">living frame.</span></h1>
+        <p>Pick photos from your phone, tablet, or computer and WebFrame builds an instant album and auto-playing slideshow — a digital picture frame for any screen you already own.</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" data-action="launch">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></svg>
+            Start a slideshow
+          </button>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+        <span class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Photos never leave your device — nothing is uploaded.
+        </span>
+
+        <!-- Signature: a CSS-built digital frame that auto-cycles -->
+        <div class="preview" aria-hidden="true">
+          <div class="screen">
+            <div class="progress"></div>
+            <div class="slide s1"></div>
+            <div class="slide s2"></div>
+            <div class="slide s3"></div>
+            <div class="slide s4"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-head">
+          <h2>Everything a frame should do</h2>
+          <p>No accounts, no installs, no clutter. Just your pictures, presented beautifully.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-5 4 4"/><path d="M17 18h6M20 15v6"/></svg></div>
+            <h3>Pick from any device</h3>
+            <p>Select one photo or hundreds straight from your camera roll, downloads, or folders. Drag and drop works too.</p>
+          </article>
+          <article class="card">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Auto-play slideshow</h3>
+            <p>Sit back and let it run. Choose your pace, shuffle the order, and enjoy gentle crossfades and a slow zoom.</p>
+          </article>
+          <article class="card">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+            <h3>Album you control</h3>
+            <p>Reorder by dragging, remove what you don't want, and tap any photo to start the show from there.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how" class="section">
+        <div class="section-head">
+          <h2>Three steps to a full screen</h2>
+          <p>From a pile of pictures to a running frame in under a minute.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="num">1</div>
+            <h3>Add your photos</h3>
+            <p>Open the app and choose images from your device, or drop them onto the page.</p>
+          </div>
+          <div class="step">
+            <div class="num">2</div>
+            <h3>Arrange the album</h3>
+            <p>Drag to reorder and trim anything you'd rather leave out. Your call, your story.</p>
+          </div>
+          <div class="step">
+            <div class="num">3</div>
+            <h3>Press play</h3>
+            <p>Start the slideshow, go full screen, and let WebFrame run the show on repeat.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" class="section">
+        <div class="cta-band">
+          <h2>Private by design</h2>
+          <p>WebFrame runs entirely in your browser. Your photos are read locally and shown back to you — they are never uploaded, stored, or sent anywhere.</p>
+          <button class="btn btn-primary" data-action="launch">Launch WebFrame</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <button class="brand" data-action="home" aria-label="WebFrame home">
+          <span class="mark" aria-hidden="true"></span>
+          <span class="wordmark">Web<b>Frame</b></span>
+        </button>
+        <div class="footer-meta">
+          <span>Built for screens of every size · Your photos stay yours.</span>
+          <span class="credit">Developed by <b>Abbel D.</b></span>
+        </div>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- ============ APP (library) ============ -->
+  <section id="app" class="view" aria-label="WebFrame app">
+    <div class="app">
+      <header class="app-head">
+        <div class="left">
+          <button class="brand" data-action="home" aria-label="Back to landing page">
+            <span class="mark" aria-hidden="true"></span>
+            <span class="app-title">Web<b>Frame</b></span>
+          </button>
+        </div>
+        <div class="right">
+          <button class="theme-toggle" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <span class="count-pill" id="countPill">0 items</span>
+          <button class="btn btn-primary btn-sm" id="playAllBtn" disabled>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></svg>
+            Play slideshow
+          </button>
+        </div>
+      </header>
+
+      <div class="app-body">
+        <div class="app-inner">
+
+          <!-- Empty state / dropzone -->
+          <div id="dropzone" class="dropzone" role="button" tabindex="0" aria-label="Add photos">
+            <div class="dz-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v13"/></svg>
+            </div>
+            <h2>Add your media</h2>
+            <p>Drag photos or videos here, or pick them from your device. JPG, PNG, GIF, WebP, HEIC, and MP4/WebM are all welcome.</p>
+            <div class="dz-actions">
+              <button class="btn btn-primary" id="browseBtn">Choose photos &amp; videos</button>
+              <button class="btn btn-ghost" id="browseFilesBtn">Browse all files</button>
+            </div>
+          </div>
+
+          <!-- Library -->
+          <div id="library" hidden>
+            <div class="lib-toolbar">
+              <h2>Your album</h2>
+              <span class="grow"></span>
+              <div class="lib-actions">
+                <button class="btn btn-ghost btn-sm" id="addMoreBtn">Add photos &amp; videos</button>
+                <button class="btn btn-ghost btn-sm" id="addFilesBtn">Browse files</button>
+                <button class="btn btn-ghost btn-sm" id="clearBtn">Clear all</button>
+              </div>
+            </div>
+            <div class="photo-grid" id="photoGrid"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SLIDESHOW ============ -->
+  <section id="slideshow" class="slideshow" aria-label="Slideshow" aria-live="polite">
+    <div class="ss-progress" id="ssProgress"></div>
+
+    <div class="ss-top">
+      <span class="ss-counter"><b id="ssCurrent">1</b> / <span id="ssTotal">1</span></span>
+      <span class="ss-caption" id="ssCaption"></span>
+      <div class="ss-top-right">
+        <button class="icon-btn" data-theme-toggle aria-label="Switch to light theme" aria-pressed="false">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn" id="ssClose" aria-label="Exit slideshow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <button class="ss-nav-zone left" id="ssZoneLeft" aria-label="Previous photo"></button>
+    <button class="ss-nav-zone right" id="ssZoneRight" aria-label="Next photo"></button>
+
+    <div class="ss-stage">
+      <div class="ss-frame kenburns" id="ssFrame">
+        <div class="ss-layer" id="ssLayerA"></div>
+        <div class="ss-layer" id="ssLayerB"></div>
+      </div>
+    </div>
+
+    <div class="ss-controls">
+      <div class="ss-transport">
+        <button class="icon-btn" id="ssPrev" aria-label="Previous">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="19 20 9 12 19 4 19 20"/><line x1="5" y1="19" x2="5" y2="5"/></svg>
+        </button>
+        <button class="ss-play" id="ssPlay" aria-label="Play or pause">
+          <svg id="ssPlayIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" stroke="none"/></svg>
+        </button>
+        <button class="icon-btn" id="ssNext" aria-label="Next">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 4 15 12 5 20 5 4"/><line x1="19" y1="5" x2="19" y2="19"/></svg>
+        </button>
+      </div>
+
+      <div class="ss-options">
+        <button class="chip" id="chipShuffle" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="m15 15 6 6"/><path d="M4 4l5 5"/></svg>
+          <span class="lbl">Shuffle</span>
+        </button>
+
+        <label class="chip keep-label" id="chipSpeed">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <select id="speedSelect" aria-label="Slide duration">
+            <option value="2000">2s</option>
+            <option value="4000" selected>4s</option>
+            <option value="6000">6s</option>
+            <option value="8000">8s</option>
+            <option value="12000">12s</option>
+          </select>
+        </label>
+
+        <button class="chip on" id="chipFit" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          <span class="lbl">Fit</span>
+        </button>
+
+        <button class="chip on" id="chipZoom" aria-pressed="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg>
+          <span class="lbl">Zoom</span>
+        </button>
+
+        <button class="chip" id="chipFull">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+          <span class="lbl">Full screen</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hidden file input (accept is set dynamically per picker) -->
+  <input type="file" id="fileInput" multiple class="visually-hidden" aria-hidden="true" />
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
